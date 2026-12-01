@@ -1,4 +1,4 @@
-# 🏃‍♂️ Running Tracker App - Kubernetes Deployment
+# 🏃‍♂️ Running Tracker App - Kubernetes Deployment.
 
 A modern, responsive running tracker application deployed on Kubernetes with automated setup and deployment scripts.
 
